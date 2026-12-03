@@ -1,0 +1,36 @@
+{
+  "title": "She Traded Her Best Memory to Save Him",
+  "fictional": true,
+  "target_seconds": 68,
+  "fps": 30,
+  "canvas": [1080, 1920],
+  "style": "warm cinematic Roblox town, restrained acting, expressive faces, brisk cuts, continuous spatial geography",
+  "characters": [
+    {"id":"MARA","role":"best friend, makes the wish","look":"mustard cardigan, dark bob, red bracelet"},
+    {"id":"ELI","role":"best friend, recovers but forgets","look":"teal hoodie, brown curls"}
+  ],
+  "locations": ["Mara's bedroom, night", "town clinic, night", "wish machine alcove", "clinic courtyard, morning"],
+  "visual_motif": "A red glass marble appears in the opening, the lost memory, and final callback.",
+  "script": [
+    {"id":"01","duration":3.5,"camera":"MARBLE_MACRO","action":"red marble rolls toward lens; child's hand stops it","line":"Mara traded away her best memory to save her best friend."},
+    {"id":"02","duration":3.2,"camera":"BEDROOM_TWO_SHOT","action":"young Mara and Eli share marbles under a blanket with a torch","line":"In their town, wishes came true—but they always took something back."},
+    {"id":"03","duration":3.0,"camera":"RULE_CLOSEUP","action":"old brass machine lights up; memory jar stays empty","line":"One wish. One memory. That was the rule."},
+    {"id":"04","duration":3.5,"camera":"CLINIC_WIDE","action":"Mara sits alone outside a closed clinic room; red marble in hand","line":"Then Eli got so sick the doctors said they couldn't help him."},
+    {"id":"05","duration":3.0,"camera":"MARA_FACE","action":"her fingers close around the marble; she looks toward the machine","line":"Mara ran to the wishing machine."},
+    {"id":"06","duration":3.5,"camera":"MACHINE_OVER_SHOULDER","action":"she places marble beside the brass wish lever","line":"She whispered, Save Eli. Take my happiest memory."},
+    {"id":"07","duration":3.0,"camera":"MEMORY_FLASHBACK","action":"young Eli tumbles off bike; marble rolls between them","line":"The machine showed her the day they first met."},
+    {"id":"08","duration":3.5,"camera":"FLASHBACK_CLOSE","action":"young Mara offers the red marble; Eli laughs","line":"Eli had fallen off his bike. Mara gave him her red marble."},
+    {"id":"09","duration":3.0,"camera":"MACHINE_INSERT","action":"light swallows glowing memory; marble remains, now cold","line":"She smiled at him—and the memory disappeared."},
+    {"id":"10","duration":3.2,"camera":"CLINIC_DOOR","action":"doctor opens door; Mara springs up","line":"The next morning, Eli woke up healthy."},
+    {"id":"11","duration":3.0,"camera":"COURTYARD_RUN","action":"Mara rushes toward Eli with marble in both hands","line":"Mara ran to him, crying with relief."},
+    {"id":"12","duration":3.0,"camera":"ELI_REACTION","action":"she presses marble into his palm; his smile fades","line":"She gave him the marble. Eli looked confused."},
+    {"id":"13","duration":3.0,"camera":"TWO_SHOT","action":"Eli gently returns marble, searching her face","line":"Why are you giving me this? he asked."},
+    {"id":"14","duration":3.3,"camera":"MARA_CLOSE","action":"she tries to explain, then swallows the words","line":"He was alive. But he didn't remember her."},
+    {"id":"15","duration":3.2,"camera":"WIDE_EXIT","action":"Mara turns away, shoulders falling","line":"Mara started to walk away."},
+    {"id":"16","duration":3.0,"camera":"MARBLE_ROLL","action":"Eli absentmindedly rolls marble across the paving stones","line":"Then Eli rolled the marble across the ground."},
+    {"id":"17","duration":3.4,"camera":"MATCHED_FLASHBACK","action":"match same roll to first meeting; Eli's old laugh echoes","line":"Just like he had on the day they met."},
+    {"id":"18","duration":3.3,"camera":"ELI_FACE","action":"he looks up at Mara, puzzled but warmly drawn to her","line":"He couldn't remember Mara—but something about her felt familiar."},
+    {"id":"19","duration":3.4,"camera":"TWO_SHOT_HOLD","action":"Mara kneels; Eli offers the marble back; both smile softly","line":"So she sat beside him, and they started again."},
+    {"id":"20","duration":3.0,"camera":"MARBLE_FINAL","action":"marble catches morning light between their hands","line":"Would you make the same trade?"}
+  ]
+}
