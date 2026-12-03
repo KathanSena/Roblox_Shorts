@@ -1,0 +1,16 @@
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+capture/
+edit_work/
+*.mp4
+*.wav
+*.mp3
+*.blend
+__pycache__/
+.venv/
+venv/
+*.pyc
+.DS_Store
+Thumbs.db

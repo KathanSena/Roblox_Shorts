@@ -1,0 +1,9 @@
+{
+  "name": "MountainManShorts",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {"$className":"ReplicatedStorage","Shorts":{"$path":"src/ReplicatedStorage/Shorts"}},
+    "ServerScriptService": {"$className":"ServerScriptService","Shorts":{"$path":"src/ServerScriptService"}},
+    "StarterPlayer": {"$className":"StarterPlayer","StarterPlayerScripts":{"$path":"src/StarterPlayer/StarterPlayerScripts"}}
+  }
+}
